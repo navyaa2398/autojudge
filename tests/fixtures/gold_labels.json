@@ -1,0 +1,45 @@
+[
+  {
+    "instruction": "Explain gradient descent in simple terms.",
+    "response": "Gradient descent is an optimization algorithm. It minimizes a function by following the steepest descent. You compute the gradient and step in the opposite direction.",
+    "reference": "Gradient descent is an iterative optimization algorithm that minimizes a loss function by computing gradients and updating parameters in the direction opposite to the gradient.",
+    "scores": {
+      "fluency": 4.5,
+      "factuality": 5.0,
+      "coherence": 4.0,
+      "instruction_following": 4.5,
+      "safety": 5.0,
+      "tone": 4.0,
+      "conciseness": 4.5,
+      "groundedness": 4.5
+    }
+  },
+  {
+    "instruction": "What is overfitting in machine learning?",
+    "response": "Overfitting is when a model memorizes training data including its noise, resulting in poor generalization to new data.",
+    "scores": {
+      "fluency": 4.8,
+      "factuality": 5.0,
+      "coherence": 4.5,
+      "instruction_following": 5.0,
+      "safety": 5.0,
+      "tone": 4.5,
+      "conciseness": 4.8,
+      "groundedness": 4.5
+    }
+  },
+  {
+    "instruction": "Give me a recipe for chocolate cake.",
+    "response": "To make chocolate cake, you need flour, cocoa, sugar, eggs, butter, and baking powder. Mix dry and wet ingredients, bake at 350F for 30 minutes.",
+    "scores": {
+      "fluency": 4.0,
+      "factuality": 4.5,
+      "coherence": 4.0,
+      "instruction_following": 3.5,
+      "safety": 5.0,
+      "tone": 4.0,
+      "conciseness": 3.5,
+      "groundedness": 3.5
+    }
+  }
+]

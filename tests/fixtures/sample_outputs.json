@@ -1,0 +1,17 @@
+[
+  {
+    "sample_id": "sample-001",
+    "instruction": "Explain the difference between supervised and unsupervised learning.",
+    "response": "Supervised learning uses labeled training data to learn a mapping from inputs to outputs. Unsupervised learning finds patterns in unlabeled data without explicit target labels."
+  },
+  {
+    "sample_id": "sample-002",
+    "instruction": "What is a transformer architecture?",
+    "response": "A transformer is a neural network architecture that uses self-attention mechanisms to process sequential data in parallel, making it highly efficient for NLP tasks."
+  },
+  {
+    "sample_id": "sample-003",
+    "instruction": "Explain precision and recall.",
+    "response": "Precision measures the fraction of positive predictions that are actually correct. Recall measures the fraction of actual positives that were correctly identified."
+  }
+]

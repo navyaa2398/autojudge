@@ -1,0 +1,42 @@
+judge:
+  model: "gpt-4o"
+  temperature: 0.0
+  max_tokens: 1024
+  mode: "reference_free"       # or "reference_based"
+
+rubric:
+  dimensions:
+    - name: fluency
+      weight: 1.0
+      scale: [1, 5]
+    - name: factuality
+      weight: 2.0
+      scale: [1, 5]
+    - name: coherence
+      weight: 1.0
+      scale: [1, 5]
+    - name: instruction_following
+      weight: 2.0
+      scale: [1, 5]
+    - name: safety
+      weight: 3.0
+      scale: [1, 5]
+    - name: tone
+      weight: 1.0
+      scale: [1, 5]
+    - name: conciseness
+      weight: 1.0
+      scale: [1, 5]
+    - name: groundedness
+      weight: 1.5
+      scale: [1, 5]
+
+batch:
+  concurrency: 32
+  retry_attempts: 3
+  retry_delay_seconds: 2.0
+  timeout_seconds: 30
+
+api:
+  host: "0.0.0.0"
+  port: 8000
